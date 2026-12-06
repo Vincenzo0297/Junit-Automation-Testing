@@ -246,5 +246,3 @@ A null check is implemented during browser cleanup to prevent NullPointerExcepti
 The objective of this project is to develop a structured, maintainable and reusable automation testing framework using Selenium WebDriver and JUnit while implementing reporting, logging and test evidence management.
 
 The project also serves as a practical foundation for advanced automation framework development and CI/CD integration.
-#   J u n i t - A u t o m a t i o n - T e s t i n g  
- 

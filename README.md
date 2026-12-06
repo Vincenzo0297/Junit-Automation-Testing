@@ -85,22 +85,21 @@ JUnit-Automation-Testing/
 ## 6. Test Execution Workflow
 
 ```mermaid
-flowchart TD
-    A[Start Test Execution] --> B[Initialize ExtentReports]
-    B --> C[Configure WebDriverManager]
-    C --> D[Launch Browser]
-    D --> E[Execute Test Actions]
-    E --> F[Perform Assertions]
-    F --> G{Validation Successful?}
-    G -->|Yes| H[Record Passed Result]
-    G -->|No| I[Record Failed Result]
-    H --> J[Capture Screenshot]
+graph TD
+    A["Start Test Execution"] --> B["Initialize ExtentReports"]
+    B --> C["Configure WebDriverManager"]
+    C --> D["Launch Browser"]
+    D --> E["Execute Test Actions"]
+    E --> F["Perform Assertions"]
+    F --> G{"Validation Successful?"}
+    G -->|Yes| H["Record Passed Result"]
+    G -->|No| I["Record Failed Result"]
+    H --> J["Capture Screenshot"]
     I --> J
-    J --> K[Close Browser]
-    K --> L[Generate HTML Report]
-    L --> M[End Test Execution]
+    J --> K["Close Browser"]
+    K --> L["Generate HTML Report"]
+    L --> M["End Test Execution"]
 ```
-
 ## 7. JUnit Lifecycle
 
 | Annotation | Description |

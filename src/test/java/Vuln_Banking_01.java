@@ -66,6 +66,7 @@ public class Vuln_Banking_01 {
     }
 
     // ==================== Initialize ExtentReports ====================
+
     @BeforeClass
     public static void setUpReport() {
         ExtentSparkReporter spark = new ExtentSparkReporter("target/reports/index.html");
@@ -80,6 +81,7 @@ public class Vuln_Banking_01 {
     }
 
     // ==================== Initialize Browser ====================
+
     @Before
     public void setUp() {
         test = extent.createTest("Vuln Banking Test");
@@ -96,6 +98,7 @@ public class Vuln_Banking_01 {
     }
 
     // ==================== Execute Automation Test ====================
+
     @Test
     public void vuln_Banking_Process() {
         try {
@@ -117,6 +120,7 @@ public class Vuln_Banking_01 {
     }
 
     // ==================== Business Process Methods ====================
+
     public void NavigatetoVulnBankPage() {
         try {
             driver.get("https://vulnbank.org/login");
@@ -203,6 +207,7 @@ public class Vuln_Banking_01 {
     }
 
     // ==================== Generate HTML Report ====================
+
     @AfterClass
     public static void generateReport() {
         if (extent != null) {
